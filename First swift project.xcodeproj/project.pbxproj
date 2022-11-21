@@ -14,6 +14,14 @@
 		22832E21291BC7FF00CA462A /* First_swift_projectTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E20291BC7FF00CA462A /* First_swift_projectTests.swift */; };
 		22832E2B291BC7FF00CA462A /* First_swift_projectUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E2A291BC7FF00CA462A /* First_swift_projectUITests.swift */; };
 		22832E2D291BC7FF00CA462A /* First_swift_projectUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E2C291BC7FF00CA462A /* First_swift_projectUITestsLaunchTests.swift */; };
+		22832E3A29222AF800CA462A /* CircleImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E3929222AF800CA462A /* CircleImage.swift */; };
+		22832E3C29222C6500CA462A /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E3B29222C6500CA462A /* MapView.swift */; };
+		22832E46292A821A00CA462A /* landmarkData.json in Resources */ = {isa = PBXBuildFile; fileRef = 22832E45292A821A00CA462A /* landmarkData.json */; };
+		22832E49292B5AF200CA462A /* Landmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E48292B5AF200CA462A /* Landmark.swift */; };
+		22832E4B292B5E2600CA462A /* ModelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E4A292B5E2600CA462A /* ModelData.swift */; };
+		22832E4F292B5FC700CA462A /* LandmarkRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E4E292B5FC700CA462A /* LandmarkRow.swift */; };
+		22832E51292B641F00CA462A /* LandmarkList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E50292B641F00CA462A /* LandmarkList.swift */; };
+		22832E53292B66B300CA462A /* LandmarkDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E52292B66B300CA462A /* LandmarkDetail.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,6 +53,14 @@
 		22832E26291BC7FF00CA462A /* First swift projectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "First swift projectUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22832E2A291BC7FF00CA462A /* First_swift_projectUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = First_swift_projectUITests.swift; sourceTree = "<group>"; };
 		22832E2C291BC7FF00CA462A /* First_swift_projectUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = First_swift_projectUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		22832E3929222AF800CA462A /* CircleImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleImage.swift; sourceTree = "<group>"; };
+		22832E3B29222C6500CA462A /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		22832E45292A821A00CA462A /* landmarkData.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; name = landmarkData.json; path = ../../../../Downloads/BuildingListsAndNavigation/Resources/landmarkData.json; sourceTree = "<group>"; };
+		22832E48292B5AF200CA462A /* Landmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Landmark.swift; sourceTree = "<group>"; };
+		22832E4A292B5E2600CA462A /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
+		22832E4E292B5FC700CA462A /* LandmarkRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkRow.swift; sourceTree = "<group>"; };
+		22832E50292B641F00CA462A /* LandmarkList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkList.swift; sourceTree = "<group>"; };
+		22832E52292B66B300CA462A /* LandmarkDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkDetail.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,8 +111,10 @@
 		22832E0D291BC7FE00CA462A /* First swift project */ = {
 			isa = PBXGroup;
 			children = (
+				22832E47292A824900CA462A /* Model */,
+				22832E3E292A812F00CA462A /* Resources */,
+				22832E3D292A811900CA462A /* Views */,
 				22832E0E291BC7FE00CA462A /* First_swift_projectApp.swift */,
-				22832E10291BC7FE00CA462A /* ContentView.swift */,
 				22832E12291BC7FF00CA462A /* Assets.xcassets */,
 				22832E14291BC7FF00CA462A /* First_swift_project.entitlements */,
 				22832E15291BC7FF00CA462A /* Preview Content */,
@@ -127,6 +145,36 @@
 				22832E2C291BC7FF00CA462A /* First_swift_projectUITestsLaunchTests.swift */,
 			);
 			path = "First swift projectUITests";
+			sourceTree = "<group>";
+		};
+		22832E3D292A811900CA462A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				22832E10291BC7FE00CA462A /* ContentView.swift */,
+				22832E3929222AF800CA462A /* CircleImage.swift */,
+				22832E3B29222C6500CA462A /* MapView.swift */,
+				22832E4E292B5FC700CA462A /* LandmarkRow.swift */,
+				22832E50292B641F00CA462A /* LandmarkList.swift */,
+				22832E52292B66B300CA462A /* LandmarkDetail.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		22832E3E292A812F00CA462A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				22832E45292A821A00CA462A /* landmarkData.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		22832E47292A824900CA462A /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				22832E48292B5AF200CA462A /* Landmark.swift */,
+				22832E4A292B5E2600CA462A /* ModelData.swift */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -235,6 +283,7 @@
 			files = (
 				22832E17291BC7FF00CA462A /* Preview Assets.xcassets in Resources */,
 				22832E13291BC7FF00CA462A /* Assets.xcassets in Resources */,
+				22832E46292A821A00CA462A /* landmarkData.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -260,7 +309,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				22832E11291BC7FE00CA462A /* ContentView.swift in Sources */,
+				22832E3C29222C6500CA462A /* MapView.swift in Sources */,
 				22832E0F291BC7FE00CA462A /* First_swift_projectApp.swift in Sources */,
+				22832E51292B641F00CA462A /* LandmarkList.swift in Sources */,
+				22832E53292B66B300CA462A /* LandmarkDetail.swift in Sources */,
+				22832E3A29222AF800CA462A /* CircleImage.swift in Sources */,
+				22832E49292B5AF200CA462A /* Landmark.swift in Sources */,
+				22832E4F292B5FC700CA462A /* LandmarkRow.swift in Sources */,
+				22832E4B292B5E2600CA462A /* ModelData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
