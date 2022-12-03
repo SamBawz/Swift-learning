@@ -12,6 +12,12 @@ struct LandmarkRow: View {
             Text(landmark.name)
             
             Spacer()
+            
+            //Add the star image if the given landmark is favorited
+            if landmark.isFavorite {
+                Image(systemName: "star.fill")
+                    .foregroundColor(.yellow)
+            }
         }
     }
 }
@@ -21,8 +27,8 @@ struct LandmarkRow_Previews: PreviewProvider {
         //A group can return multiple previews
         Group {
             //The preview will have a parameter for a landmark in the json file. This is because we created the landmark variable in the LandmarkRow struct
-            LandmarkRow(landmark: landmarks[0])
-            LandmarkRow(landmark: landmarks[1])
+            LandmarkRow(landmark: ModelData().landmarks[0])
+            LandmarkRow(landmark: ModelData().landmarks[1])
         }
         //Adjust the size to be list sized
             .previewLayout(.fixed(width: 300, height: 70))

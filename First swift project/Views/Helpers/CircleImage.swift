@@ -1,15 +1,11 @@
-//
-//  CircleImage.swift
-//  First swift project
-//
-//  Created by Sam Bos on 14/11/2022.
-//
-
 import SwiftUI
 
 struct CircleImage: View {
+    //Add a parameter to specify which image to display
+    var image : Image
+    
     var body: some View {
-        Image("turtlerock")
+        image
             .clipShape(Circle())
             .overlay {
                 Circle().stroke(.white, lineWidth: 4)
@@ -20,6 +16,7 @@ struct CircleImage: View {
 
 struct CircleImage_Previews: PreviewProvider {
     static var previews: some View {
-        CircleImage()
+        //Preview uses the turtlerock image from the assets
+        CircleImage(image: Image("turtlerock"))
     }
 }

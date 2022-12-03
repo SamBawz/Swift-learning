@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2255987C293BA334006C1415 /* FavoriteButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2255987B293BA334006C1415 /* FavoriteButton.swift */; };
 		22832E0F291BC7FE00CA462A /* First_swift_projectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E0E291BC7FE00CA462A /* First_swift_projectApp.swift */; };
 		22832E11291BC7FE00CA462A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22832E10291BC7FE00CA462A /* ContentView.swift */; };
 		22832E13291BC7FF00CA462A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22832E12291BC7FF00CA462A /* Assets.xcassets */; };
@@ -42,6 +43,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		2255987B293BA334006C1415 /* FavoriteButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteButton.swift; sourceTree = "<group>"; };
 		22832E0B291BC7FE00CA462A /* First swift project.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "First swift project.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22832E0E291BC7FE00CA462A /* First_swift_projectApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = First_swift_projectApp.swift; sourceTree = "<group>"; };
 		22832E10291BC7FE00CA462A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -55,7 +57,7 @@
 		22832E2C291BC7FF00CA462A /* First_swift_projectUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = First_swift_projectUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		22832E3929222AF800CA462A /* CircleImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleImage.swift; sourceTree = "<group>"; };
 		22832E3B29222C6500CA462A /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
-		22832E45292A821A00CA462A /* landmarkData.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; name = landmarkData.json; path = ../../../../Downloads/BuildingListsAndNavigation/Resources/landmarkData.json; sourceTree = "<group>"; };
+		22832E45292A821A00CA462A /* landmarkData.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = landmarkData.json; sourceTree = "<group>"; };
 		22832E48292B5AF200CA462A /* Landmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Landmark.swift; sourceTree = "<group>"; };
 		22832E4A292B5E2600CA462A /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
 		22832E4E292B5FC700CA462A /* LandmarkRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkRow.swift; sourceTree = "<group>"; };
@@ -88,6 +90,26 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2255987D293BA3D8006C1415 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				22832E3929222AF800CA462A /* CircleImage.swift */,
+				22832E3B29222C6500CA462A /* MapView.swift */,
+				2255987B293BA334006C1415 /* FavoriteButton.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		2255987E293BA3FF006C1415 /* Landmarks */ = {
+			isa = PBXGroup;
+			children = (
+				22832E4E292B5FC700CA462A /* LandmarkRow.swift */,
+				22832E50292B641F00CA462A /* LandmarkList.swift */,
+				22832E52292B66B300CA462A /* LandmarkDetail.swift */,
+			);
+			path = Landmarks;
+			sourceTree = "<group>";
+		};
 		22832E02291BC7FE00CA462A = {
 			isa = PBXGroup;
 			children = (
@@ -150,12 +172,9 @@
 		22832E3D292A811900CA462A /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				2255987E293BA3FF006C1415 /* Landmarks */,
+				2255987D293BA3D8006C1415 /* Helpers */,
 				22832E10291BC7FE00CA462A /* ContentView.swift */,
-				22832E3929222AF800CA462A /* CircleImage.swift */,
-				22832E3B29222C6500CA462A /* MapView.swift */,
-				22832E4E292B5FC700CA462A /* LandmarkRow.swift */,
-				22832E50292B641F00CA462A /* LandmarkList.swift */,
-				22832E52292B66B300CA462A /* LandmarkDetail.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -311,6 +330,7 @@
 				22832E11291BC7FE00CA462A /* ContentView.swift in Sources */,
 				22832E3C29222C6500CA462A /* MapView.swift in Sources */,
 				22832E0F291BC7FE00CA462A /* First_swift_projectApp.swift in Sources */,
+				2255987C293BA334006C1415 /* FavoriteButton.swift in Sources */,
 				22832E51292B641F00CA462A /* LandmarkList.swift in Sources */,
 				22832E53292B66B300CA462A /* LandmarkDetail.swift in Sources */,
 				22832E3A29222AF800CA462A /* CircleImage.swift in Sources */,
